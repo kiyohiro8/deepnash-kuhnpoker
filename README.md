@@ -9,8 +9,7 @@ DeepNashアルゴリズムのKuhn Pokerによる検証実装です。
 ### DeepNashの主要コンポーネント
 
 - **V-trace**: オフポリシー補正を行う強化学習アルゴリズム
-- **NeuRD (Neural Replicator Dynamics)**: ゲーム理論に基づく政策更新
-- **正則化報酬変換**: 探索を促進するエントロピー正則化
+- **NeuRD (Neural Replicator Dynamics)**: ゲーム理論に基づく方策の更新
 
 ## ディレクトリ構成
 
@@ -111,4 +110,4 @@ pytest tests/
 ## 参考文献
 
 - [Mastering the Game of Stratego with Model-Free Multiagent Reinforcement Learning](https://arxiv.org/abs/2206.15378)
-- [OpenSpiel](https://github.com/google-deepmind/open_spiel) - DeepNashの参考実装を含む
+- [OpenSpiel](https://github.com/google-deepmind/open_spiel) - DeepNashが実装されているので参考にしました。
